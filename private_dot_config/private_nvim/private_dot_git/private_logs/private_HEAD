@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 39925175ac8e76af0b656dca66b23f5ee46fbe0f everywhereless <everywhereless@gmail.com> 1779057095 +0530	clone: from github.com:everywhereless/neovim.git
+39925175ac8e76af0b656dca66b23f5ee46fbe0f 2fbc45d2a9ae2bc28434d7165d0ec1c0e7fdb5a8 everywhereless <everywhereless@gmail.com> 1779291784 +0530	commit: add nvim-notify
+2fbc45d2a9ae2bc28434d7165d0ec1c0e7fdb5a8 a8c6b23aff2e280f2235b29fd8d44e60d3da6144 everywhereless <everywhereless@gmail.com> 1779291813 +0530	commit: add neotree.nvim
+a8c6b23aff2e280f2235b29fd8d44e60d3da6144 fd2446e1302c087941da7746c5423d563e0ad16f everywhereless <everywhereless@gmail.com> 1779291964 +0530	commit: add neorg.nvim & other changes
